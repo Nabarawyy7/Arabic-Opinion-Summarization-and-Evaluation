@@ -43,6 +43,7 @@ Summaries, on 15 test restaurants:
 | File | Content |
 |---|---|
 | `AOSED_complete_project_submission.ipynb` | Final notebook: the full project with its outputs |
+| `AOSED_IEEE_Report.pdf` | Final report in IEEE format |
 | `AOSED_Final_Deliverable.pptx` | Final presentation |
 | `NLP_Project_Phase_1.ipynb` | Phase 1 notebook: exploration and preprocessing |
 | `AOSED_Dataset_Exploration_Preprocessing.pptx` | Phase 1 slides |
